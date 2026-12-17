@@ -1,8 +1,8 @@
 # THE TURNING STACKS
 
 [![make.fun](https://make.fun/badge/best-stealth-game-20261216-1200.svg)](https://make.fun/c/best-stealth-game-20261216-1200)
-[![rank](https://make.fun/badge/best-stealth-game-20261216-1200/Abkhas/stealth-vm33-20261217/rank.svg)](https://make.fun/c/best-stealth-game-20261216-1200)
-[![reward](https://make.fun/badge/best-stealth-game-20261216-1200/Abkhas/stealth-vm33-20261217/reward.svg)](https://make.fun/c/best-stealth-game-20261216-1200)
+[![rank](https://make.fun/badge/best-stealth-game-20261216-1200/Abkhas/stealth-vm33fix-20261217/rank.svg)](https://make.fun/c/best-stealth-game-20261216-1200)
+[![reward](https://make.fun/badge/best-stealth-game-20261216-1200/Abkhas/stealth-vm33fix-20261217/reward.svg)](https://make.fun/c/best-stealth-game-20261216-1200)
 
 **The shelves turn, and the forecast is printed before they do.**
 An amber cat steals the $1,080 First Folio from a revolving-stack
@@ -15,7 +15,7 @@ tolls grow by the second, a folio seen in a cone loses $18/s of
 value, and the bell that buys stillness spends silence.
 
 Four librarians, each one silhouette, colour, hat and tool: Maud
-Vellum (tall hat, keys jingle — heard, not seen — ?76% losing
+Vellum (tall hat, keys jingle — heard, not seen — wary 76% losing
 interest), Otto Fenn (flat cap, trolley, dozing, wakes in 0.8 s),
 Priya Quill (gold scarf, catalogue cards, looks away in 1.4 s),
 Silas Rook (cap, closing bell, turns in 1.4 s). The rail prices

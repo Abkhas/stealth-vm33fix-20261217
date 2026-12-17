@@ -436,7 +436,7 @@ function drawRoomScene(state) {
   drawFolio(FLOOR.x + FLOOR.w * 0.78, FLOOR.y + FLOOR.h * 0.55);
   for (const g of state.guards) {
     drawLibrarian(g);
-    pill(`${g.name} ?${g.wary}%`, g.px, g.py + 44, 13.5, '#ffffff', INK,
+    pill(`${g.name} wary ${g.wary}%`, g.px, g.py + 44, 13.5, '#ffffff', INK,
       'center');
   }
   drawCat(state.cat[0], state.cat[1], state.catLabel);
@@ -444,7 +444,7 @@ function drawRoomScene(state) {
     FLOOR.x + FLOOR.w * 0.30, FLOOR.y + 26, 17, RED, '#ffffff', 'center');
   pill('NEXT AISLE →', FLOOR.x + FLOOR.w * 0.60, FLOOR.y + FLOOR.h - 62,
     14, '#ffffff', TEAL, 'center');
-  pill('♪ Maud\'s keys jingle · heard, not seen',
+  pill('Maud\'s keys jingle · heard, not seen',
     FLOOR.x + 176, FLOOR.y + 62, 14, '#17352f', '#f7ecd2', 'center');
   nearMissStrip(state.wary);
   drawRail(state);
